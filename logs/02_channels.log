@@ -1,0 +1,16 @@
+A 10653 B 3054 C 1492
+doc cur loss 5.094 91 s
+doc nar loss 3.513 106 s
+tag cur loss 5.514 119 s
+tag nar loss 4.224 134 s
+audio cur loss 6.167 148 s
+audio nar loss 5.139 163 s
+image cur loss 4.999 177 s
+image nar loss 3.449 193 s
+lyrics cur loss 6.104 207 s
+lyrics nar loss 5.117 224 s
+B 0 16000 246 s
+B 4800 16000 524 s
+B 9600 16000 811 s
+B 14400 16000 1069 s
+done 1155

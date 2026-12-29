@@ -1,0 +1,4 @@
+rows (3530836, 75) 17.966362237930298
+seed 0 iters 327 nDCG@20 0.1609 cand recall 0.544 1625
+seed 1 iters 260 nDCG@20 0.1629 cand recall 0.544 2897
+seed 2 iters 329 nDCG@20 0.1625 cand recall 0.544 4658

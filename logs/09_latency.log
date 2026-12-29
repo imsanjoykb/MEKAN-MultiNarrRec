@@ -1,0 +1,3 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2672.67it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'encode': [24.328374998731306, 30.314082849872648], 'channels': [109.3255935011257, 193.04615829769318], 'fusion': [25.193935998686356, 31.61933815044904], 'total': [161.62967100171954, 249.30563075085956]}

@@ -1,0 +1,11 @@
+EF-Tower 0 C nDCG@20 0.1343 test 0.0711 191 s
+EF-Tower 1 C nDCG@20 0.1322 test 0.0737 267 s
+EF-Tower 2 C nDCG@20 0.1331 test 0.0728 347 s
+GRU-EF 0 C nDCG@20 0.1316 test 0.0675 434 s
+GRU-EF 1 C nDCG@20 0.1306 test 0.0675 514 s
+GRU-EF 2 C nDCG@20 0.1288 test 0.0692 596 s
+/home/claude/results/mekan/src/02b_neural_baselines.py:15: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  s.emb = nn.Embedding(ctx.N + 1, d); nn.init.normal_(s.emb.weight, std=.02); s.pos = nn.Parameter(torch.randn(8, d) * .02); s.enc = nn.TransformerEncoder(nn.TransformerEncoderLayer(d, 2, 256, .2, batch_first=True, norm_first=True), 2)
+SASRec 0 C nDCG@20 0.0922 test 0.0348 776 s
+SASRec 1 C nDCG@20 0.0921 test 0.0353 902 s
+SASRec 2 C nDCG@20 0.0905 test 0.0358 1024 s

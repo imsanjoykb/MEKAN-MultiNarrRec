@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2622.24it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+u_test 8000 71 s
+doc 47071 156 s
+tag 47071 377 s
+a_test 8000 108 s
+u_train 121592 1351 s
+a_train 121592 976 s
